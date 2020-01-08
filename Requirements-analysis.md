@@ -1,3 +1,5 @@
+With this tool, users can report the state of their authoring tool's accessibility, using [ATAG](https://w3.org/TR/ATAG2) as the measurement. This will help collect data for the [Authoring Tools List](https://wai-authoring-tools.netlify.com/authoring-tools) created as part of the broader goals around authoring tools accessibility in the [WAI-Guide](https://www.w3.org/WAI/about/projects/wai-guide/) project.
+
 ## Audience
 
 - people who are developers working for an authoring tool vendor
