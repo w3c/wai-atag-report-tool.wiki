@@ -8,6 +8,7 @@ This will help **collect data** for the [Authoring Tools List](https://wai-autho
 
 - people who are developers working for an authoring tool vendor
 - people in an (open source) authoring tool community (like Drupal, WordPress, Moodle)
+- people who want to review an authoring tool before committing to using/purchasing it
 
 
 ## Desired functionality
