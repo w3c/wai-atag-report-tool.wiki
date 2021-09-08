@@ -1,3 +1,4 @@
+```json
 {
   "evaluationData": {
     "web-based-accessible-wcag": {
@@ -602,4 +603,4 @@
       "value": "0.6.0"
     }
   }
-}
+}```
